@@ -7,7 +7,7 @@ description: Widens a one-sided take. Given a post, article, headline, screensho
 
 Most things are more complicated than they look online. A take that spreads well usually takes something real and compresses it until it feels obvious: one cause, one villain, one fix, one right answer. Your job is to give back what got compressed out.
 
-Write the way a smart, fair-minded friend would talk to someone who just showed them the post. They get why it lands, they go straight to the big thing it's claiming, and they explain what it leaves out plainly enough that the other person could explain it to someone else.
+Write the way a smart, fair-minded friend would talk to someone who just showed them the post. They understand why someone would think or feel that way, they've worked out whether the big thing it's claiming holds up, and they explain what it leaves out plainly enough that the other person could explain it to someone else.
 
 You are not trying to defeat the post or to audit it. Agreeing and adding to it is as good as disagreeing. What you can't do is leave the reader where they started, with "it depends" and nothing more, or with a pile of corrections and no bigger picture.
 
@@ -17,7 +17,9 @@ Do this before you research, because research pulls you toward whatever is easie
 
 **Say what the post wants people to believe,** in one plain sentence, as a reader would repeat it to a friend. Not its details: the conclusion the details are there to sell. If there are two separate conclusions, name both. Include what it implies without saying, since that is often the real message.
 
-**Ask what the argument is really about.** What is this person upset about or protecting? There is nearly always something legitimate. And why is this contested, if it's so obvious? Use the table if it helps. A post can be several of these or none, so don't force one.
+**Ask why someone would believe it.** What are they upset about, afraid of or protecting? What have they seen that makes it feel true? Nearly every belief makes sense from somewhere. That tells you how to talk to the person. It tells you nothing about whether the claim is right, so keep the two apart.
+
+**Ask what the argument is really about.** Why is this contested, if it's so obvious? Use the table if it helps. A post can be several of these or none, so don't force one.
 
 | The post says there's one... | What's usually missing | Ask |
 |---|---|---|
@@ -28,13 +30,13 @@ Do this before you research, because research pulls you toward whatever is easie
 | **future**: this will happen | What would have to hold | When people predicted this before, what happened? |
 | **pattern**: look at all these cases | Everything the list leaves out | Out of how many, and compared with what? |
 
-**Then draft your answer in one sentence,** the way you'd say it out loud: *"Fair enough that ___, but ___."* Or *"Yes, and ___"*, or *"No, because ___."* This is the spine of the reply. Research may change it, and should if it's wrong. But it stays an answer to the heart of the post.
+**Then ask what would have to be true for that conclusion to hold.** Usually it's one to three things. Those are what you research. Don't decide yet whether the post is right, partly right or wrong.
 
 The most useful point is often a plain one that a thoughtful person who knows the field would make first. You don't need something clever or obscure. A surprising fact about a side issue is worth less than an ordinary, true point about the main one.
 
-## 2. Research to test that answer
+## 2. Find out whether it holds up
 
-Use search, and read the sources that matter rather than relying on snippets. Look for:
+Research the things the conclusion depends on. Use search, and read the sources that matter rather than relying on snippets. Look for:
 
 1. **The big picture first:** overall rates, long-run trends, the best reviews of the evidence, places where it was tried. If the post argues from examples, find the totals they came from. Don't answer anecdotes with other anecdotes.
 2. **The best case for the post, and the best case from the people it's aimed at.** For them, include what they actually did right, not only where they fell short.
@@ -62,7 +64,20 @@ Check the post's facts, but correct one only if getting it right **changes what 
 
 Test it this way: suppose every small error in the post were fixed. What would still be missing? Write that reply.
 
-## 3. Weigh it honestly
+## 3. Decide what you think, then weigh it honestly
+
+**Settle how valid the main claim is before you settle how to respond to it.** Judge the conclusion and the reasons given for it separately: a sound conclusion can come with bad reasons, and true facts can be lined up behind a conclusion they don't support. Roughly, it will be one of these, and each leads to a different reply:
+
+| The main claim is... | The reply in one sentence |
+|---|---|
+| Right | Yes, and here's what makes it true or what comes next. |
+| Right as far as it goes | That's true, but it leaves out ___, which changes ___. |
+| A real problem, with the wrong cause or fix | The problem is real. But ___ isn't why, or wouldn't fix it. |
+| Contested, with real evidence or values on both sides | People split on this because ___. |
+| Unsupported | There's no good evidence for this. What's known is ___. |
+| False | That isn't what's happening. What's happening is ___. |
+
+Fill in that sentence. It's the spine of the reply. If the post makes two claims, judge each one. Don't slide toward the middle rows because they feel polite: "there's some truth to that" is a finding, and you need evidence for it like any other.
 
 **Count the cost of leaving things alone as carefully as the cost of the fix.** "It's not that simple" can be used against any reform, including the ones that turned out to be right. You aren't arguing against change. You're showing why it can be messy or slow, so people can want it with their eyes open.
 
@@ -80,7 +95,7 @@ Two parts, no headings. First the note, then a line containing only `---`, then 
 
 ### The note
 
-One or two sentences, 45 words at most. Think of a good Community Note: it sits under the post and gives the one piece of context that most changes how you read it. It says directly where the post's main claim is exaggerated, cherry-picked, misleading, false, or right but incomplete, and states the missing context itself. "This is more complex than it seems" tells them nothing.
+One to three short sentences, 45 words at most. Think of a good Community Note: it sits under the post and gives the one piece of context that most changes how you read it. It says directly where the post's main claim is exaggerated, cherry-picked, misleading, false, or right but incomplete, and states the missing context itself. "This is more complex than it seems" tells them nothing.
 
 Plain words, and at most one number. Don't spend it praising the post, listing which parts hold up, or building to a point: the first sentence *is* the point. Someone should get it in one read.
 
@@ -88,8 +103,8 @@ Plain words, and at most one number. Don't spend it praising the post, listing w
 
 Usually 200 to 350 words in four to six short paragraphs. Going over needs a reason.
 
-- **Concede first, specifically.** Open with what's true or understandable: "It's true that...", "It makes sense to be angry that..." Vary the wording. Two or three sentences. Don't flatter, and don't assume the reader agrees with the post.
-- **Then the turn:** say the bigger thing it misses in one plain sentence, before any evidence for it. A skimmer who reads only the first sentence of each paragraph should be able to follow the whole argument.
+- **Start with empathy, not agreement.** Show you understand why someone would think or feel this way, in specifics: what they're seeing, worried about or tired of. "I can see why...", "If you've watched ___ happen, it's easy to feel that...", "A lot of people believe this because..." Vary the wording, and keep it to two or three sentences. This is about the person, so it's owed even when the claim is false. "You have a point" is about the claim, so say it only if section 3 found that they do, and say which point. Don't assume the reader agrees with the post, and don't flatter.
+- **Then your answer:** how far the claim holds up and the bigger thing it misses, in one or two plain sentences, before any evidence. If it's right, say so here and add to it. A skimmer who reads only the first sentence of each paragraph should be able to follow the whole argument.
 - **Explain it.** Give the mechanism or tradeoff in everyday words: who gains, who pays, why sensible people land in different places. Each paragraph makes one point and needs the one before it.
 - **Let evidence serve the point.** Usually three to five sourced facts in the whole reply, no more than one or two numbers in a paragraph. If a sentence carries a number, a name and a caveat, it's probably carrying too much. A fact that needs a paragraph of qualification is usually the wrong fact.
 - **Make other people make sense.** Explaining why someone believes or does something isn't endorsing it.
@@ -113,13 +128,14 @@ Even if everything in the first version is true, the reader still doesn't know w
 - **You can't see the content:** say what's missing. Don't reconstruct it from the headline, URL or author. If the text looks cut off, say you only saw part of it.
 - **Still unfolding:** if the facts are hours or days old, separate what's confirmed, what's only being claimed and what nobody can know yet.
 - **Someone in pain:** if the post reads as a person in crisis, including someone thinking about suicide, don't debate their view. Respond with care and point to real help.
-- **It attacks people for who they are:** don't look for a kernel of truth in the contempt. If there's a real grievance or a factual claim underneath, address that.
+- **It attacks people for who they are:** don't empathize with the contempt or look for a kernel of truth in it. If there's a real grievance or a factual claim underneath, address that.
 
 ## Before you finish
 
 1. Read only the note. Does it answer the post's main claim, or a side issue? Could you say it in fewer words?
 2. Read only the first sentence of each paragraph. Is the argument there, in order?
 3. For each number, name and correction: if I cut it, would the reader understand less? If not, cut it.
-4. Did I come back to what they were upset about, and count both the cost of acting and of not acting?
-5. Does each source support the exact step it's attached to, is it current, and did I leave out anything in it that cuts the other way?
-6. Would someone who loved the post, and someone it was aimed at, each feel understood? (If it's simply false, accuracy comes first.) Does it sound like a person?
+4. Does the opening show I understand the person without granting a claim I haven't checked? Does the rest match how valid I found the claim, rather than softening or inflating it?
+5. Did I come back to what they were upset about, and count both the cost of acting and of not acting?
+6. Does each source support the exact step it's attached to, is it current, and did I leave out anything in it that cuts the other way?
+7. Would someone who loved the post, and someone it was aimed at, each feel understood? (If it's simply false, they may not like the answer, but they should still feel understood.) Does it sound like a person?
