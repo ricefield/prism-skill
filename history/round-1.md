@@ -87,3 +87,24 @@ Their words, shortened. These outrank the draft rubric where they differ.
 - Wanted tighter writing and tradeoffs explained plainly and directly (5A).
 
 (Notes on the heart of each post are left out: they would contaminate later runs.)
+
+Follow-up on the v2 skill, same day:
+
+- Assess how valid the post's claim is before saying "fair enough". Agreement is
+  a finding, so it can't be the template.
+- The reply opens with empathy for the reader, not a concession: "I can see why
+  you might think / feel that way", "some people might believe this". That's
+  different from "you have a point". Empathy is about the person and always
+  owed; agreement is about the claim and has to be earned by evidence.
+- This also governs "while this may be true": use it only when it may be.
+
+Changes for round 2:
+- Skill v2: heart before research; judge how valid the claim is before taking a
+  stance; open with empathy for the reader, not a concession; correct a fact only if it changes the
+  conclusion; note of at most 45 words; reply 200-350 words; 3-5 sourced facts.
+- Task file states no lengths, so the skill's own can be tested. Give the
+  one-liner the same limits, or concision alone could explain a win.
+- Replace "Now I see" with: did it get to the heart (yes / partly / no)? Add: did
+  the opening understand the reader without agreeing too soon?
+- These eight shaped v2, so they are now development posts. They can show whether
+  the complaints are fixed, not whether v2 beats anything. Only fresh posts can.
