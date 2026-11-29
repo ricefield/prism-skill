@@ -11,4 +11,4 @@ afterward.
 
 | Version | What changed | Why | Evidence before | Result | SKILL.md sha256 |
 |---|---|---|---|---|---|
-| v1 | First draft | Goal discussion, 15 r/changemyview replies, 60-post premise check | [goal-and-taste](goal-and-taste.md) | not yet run | `05cce022b0ec` |
+| v1 | First draft | Goal discussion, 15 r/changemyview replies, 60-post premise check | [goal-and-taste](goal-and-taste.md) | blind: skill 4, one-liner 2, tie 1, neither 1; confounded by order | `05cce022b0ec` |
