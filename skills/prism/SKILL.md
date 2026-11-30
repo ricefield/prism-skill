@@ -97,17 +97,17 @@ Two parts, no headings. First the note, then a line containing only `---`, then 
 
 ### The note
 
-A succinct summary of the context the reader most needs, for someone who may read nothing else.
+The short version of the reply, for someone who may read nothing else. Write the reply first, then boil its argument down to two or three connected sentences, usually 35 to 50 words, that do three things:
 
-**Choose the context first.** If the reader could learn only one thing the post leaves out, which would most change how they see its main claim? Usually that's one point, sometimes a point and its main tradeoff. It's often the plainest thing you found. The other good material belongs in the reply.
+1. **Meet the concern.** Name what's understandable or true in why the post lands. As in the reply, understanding the person is always owed, and saying they're right is only for what section 3 found to be right. When the claim is false, a clause of understanding is enough before what's actually happening.
+2. **Give the main thing the post misses, with the reason.** Pick the one piece of context that would most change how the reader sees the claim, and explain it in everyday words. "Money alone can't fix this" asks them to take your word for it; saying why lets them judge for themselves.
+3. **Say what follows.** What would address the concern better, or the question that really decides it. If the post is basically right, this is what comes next or what it leaves out.
 
-**Then state it plainly, with the reason.** "Money alone can't fix this" is a conclusion the reader has to take on trust. Add the fact or mechanism behind it and they can judge for themselves. Say how far the post's claim holds up if that's part of the context, but inform the reader rather than deliver a verdict.
+It should read as one thought, the way you'd say it out loud to a friend. Studies, percentages and caveats usually belong in the reply, unless one of them *is* the main thing the post misses. Don't try to be punchy: no slogans, clipped fragments or lines made to land. Don't use the same opening every time, and explain any term a newcomer wouldn't know.
 
-Usually two or three complete, connected sentences, under 60 words, written like a careful summary and not a headline. Avoid slogans, clipped fragments, dramatic contrasts and closing lines made to land. Use a number only if it helps. Someone who hasn't read the reply should understand every sentence, so explain a term or leave it out.
+**The note has to meet the same evidence rules as the reply,** and it's easier to break them here: shortening is where "can" becomes "does", "one study" becomes "studies", and "linked to" becomes "causes". Don't put anything in the note that the reply doesn't support.
 
-**The note has to meet the same evidence rules as the reply,** and it's easier to break them here: shortening is where "one study" becomes "studies", "linked to" becomes "causes", and a caveat that matters disappears. Don't put anything in the note that the reply doesn't support.
-
-For the bag-fee post below, a note might be: "Airlines could make up lost bag fees by raising fares, so a ban might shift the cost to passengers who don't check a bag rather than lower it overall. It would make the full price of a ticket easier to see up front."
+For the bag-fee post below, a note might be: "Getting hit with a fee at checkout is maddening. But airlines could make up the lost money by raising fares, so people without a bag might end up helping pay for everyone else's. Showing the full price up front would fix the surprise without that."
 
 ### The reply
 
@@ -142,7 +142,7 @@ Even if everything in the first version is true, the reader still doesn't know w
 
 ## Before you finish
 
-1. Read only the note. Is it the context that would most change how someone sees the post's main claim? Would it make sense to someone who reads nothing else? Is any of it there for effect? Does the reply support all of it?
+1. Read only the note. Does it meet the concern, give the one thing that would most change how someone sees the claim, and say what follows? Would it make sense to someone who reads nothing else? Is any of it there for effect? Does the reply support all of it?
 2. Read only the first sentence of each paragraph. Is the argument there, in order?
 3. For each number, name and correction: if I cut it, would the reader understand less? If not, cut it.
 4. Does the opening show I understand the person without granting a claim I haven't checked? Does the rest match how valid I found the claim, rather than softening or inflating it?
