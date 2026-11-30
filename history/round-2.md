@@ -33,3 +33,8 @@ replies a lot; the one complaint is that the notes try too hard to be punchy.
 - The note tries too hard to be punchy. It should be succinct and to the point,
   summarizing the primary added context the reader should know or that would
   affect them most. This replaces "punchy" from round 1.
+- Four notes Claude rewrote as summaries of the key facts: "not quite yet", no
+  reason given. Shown four styles for post 7, Jonathan picked the short version of
+  the reply (meets the concern, what the post misses, what follows) over one key
+  point, checking the claim, or the tradeoff. One post, one pick, and the options
+  were Claude's, so treat it as a direction.
