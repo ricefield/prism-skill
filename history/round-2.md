@@ -38,3 +38,7 @@ replies a lot; the one complaint is that the notes try too hard to be punchy.
   the reply (meets the concern, what the post misses, what follows) over one key
   point, checking the claim, or the tradeoff. One post, one pick, and the options
   were Claude's, so treat it as a direction.
+- The four notes rewritten that way: "much better", except the rent freeze (8),
+  "still lacking". Claude's diagnosis: it answered a piece of Forbes's claim instead of
+  the claim, then listed remedies. The reply behind it also doesn't explain how
+  rent control works or what this freeze covers, which Jonathan asked for in round 1.
