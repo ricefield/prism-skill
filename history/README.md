@@ -1,0 +1,14 @@
+# Version history
+
+Each version is one pull request: a commit with the evidence that prompted it, then the skill change.
+A version's own results appear in the next pull request, as the evidence for the next change.
+
+**This history was reconstructed on 2026-11-30.** The work was done without version control, so commits and
+pull requests were made afterward. The text is the real text: v1 to v8 are byte-for-byte what was run, checked
+against the copy saved with each round. Unrun drafts of v2 and v3 were rebuilt by replaying logged edits, and the replay
+ends exactly at the saved version. Author dates are when the work happened. Pull request descriptions were written
+afterward.
+
+| Version | What changed | Why | Evidence before | Result | SKILL.md sha256 |
+|---|---|---|---|---|---|
+| v1 | First draft | Goal discussion, 15 r/changemyview replies, 60-post premise check | [goal-and-taste](goal-and-taste.md) | not yet run | `05cce022b0ec` |
