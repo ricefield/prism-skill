@@ -38,7 +38,7 @@ The skill stands alone: no build step, API key or dependencies.
 ### Claude Code
 
 ```bash
-git clone git@github.com:ricefield/prism-skill.git
+git clone https://github.com/ricefield/prism-skill.git
 ```
 
 ```bash
@@ -59,7 +59,7 @@ ln -s "$PWD/prism-skill/skills/prism" ~/.claude/skills/prism
 Not tested yet. If it fails, copy the folder as above.
 
 ```bash
-npx skills add git@github.com:ricefield/prism-skill.git --skill prism
+npx skills add https://github.com/ricefield/prism-skill.git --skill prism
 ```
 
 ### Claude app (claude.ai or desktop)
@@ -81,8 +81,7 @@ Paste a post, link or screenshot, with or without a question:
 
 > /prism "Airlines raked in $7 billion in bag fees last year. Pure greed. Ban them and flying gets cheaper."
 
-Asking "what's missing here?" or "what's the other side?" about a post should trigger it too. While the repo is
-private, installing needs access to it.
+Asking "what's missing here?" or "what's the other side?" about a post should trigger it too.
 
 ## How it was made
 
