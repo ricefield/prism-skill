@@ -113,3 +113,7 @@ v8 is the accepted version. The reader's verdict on it: "much much better, I thi
 
 Prism began as a Chrome extension, in [ricefield/prism](https://github.com/ricefield/prism). That repo has its own
 older copy of a Prism skill and doesn't use this one yet. This repo doesn't depend on it.
+
+## License
+
+[MIT](LICENSE)
