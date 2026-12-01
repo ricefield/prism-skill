@@ -14,4 +14,5 @@ afterward.
 | v1 | First draft | Goal discussion, 15 r/changemyview replies, 60-post premise check | [goal-and-taste](goal-and-taste.md) | blind: skill 4, one-liner 2, tie 1, neither 1; confounded by order | `05cce022b0ec` |
 | v2 | Heart first; shorter; fewer facts; empathy rather than concession | Lost the main claim in details | [round-1](round-1.md) | "a lot better, I like them a lot"; notes too punchy | `6134cb690ce2` |
 | v3 | Note = short version of the reply; tighter sourcing; explain the category | Notes tried too hard to be punchy; citations of unopened pages | [round-2](round-2.md) | note style better; explanation rule did not take | `ba58a8134f4e` |
-| v4 | Rework: explain with no facts first, then add evidence | Adding a rule to v3 didn't produce explanation | [round-3](round-3.md) | not yet run | `37a5f45a7893` |
+| v4 | Rework: explain with no facts first, then add evidence | Adding a rule to v3 didn't produce explanation | [round-3](round-3.md) | blind: skill 6, one-liner 3; confounded by order | `37a5f45a7893` |
+| v5 | Say what else is going on; direct notes; understanding, not sympathy | Landed on "the evidence is insufficient"; notes indirect | [round-4](round-4.md) | not yet run | `d2374aaacf59` |
