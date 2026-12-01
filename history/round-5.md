@@ -23,3 +23,6 @@ Files in benchmark/round-5/ (git-ignored). Awaiting Jonathan's read. Skill uncha
 
 Candidate fixes (not made): before writing, list the cases found that test the story and say which go in;
 for each cited page write down the one thing on it that cuts the other way, and use it or drop the claim.
+
+Round 5 read (Nov 30): Jonathan "pretty happy with these"; no per-post answers. So v5 is the accepted
+baseline for regression checks (benchmark/round-5/SKILL-as-run.md, sha256 starts d2374aaacf59).
