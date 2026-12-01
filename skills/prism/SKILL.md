@@ -51,7 +51,9 @@ You will learn far more than belongs in the reply. Most of it should stay out.
 These are a gate. A reply that fails them is worse than no reply.
 
 - **Evidence has to support the exact step the argument takes.** If you only have half of it, say so.
-- **Don't leave out the half that hurts your point.** If a study found something in both directions, a one-sided summary of it is an error.
+- **Don't leave out the half that hurts your point.** If a study found something in both directions, a one-sided summary of it is an error. So is citing the studies that agree with you when you also found serious ones that don't.
+- **Cite only pages you opened and read.** A search summary isn't a source. If a page won't open, find one that does or leave the claim out.
+- **Say only what the source says.** Don't add a unit, date, cause or scope it doesn't give.
 - **Check that it's still true, and where it came from.** Rulings get reversed, studies revised, quotes misattributed.
 - **"You've got the purpose wrong" needs proof of purpose** from the people who made the thing.
 - **Never invent an experience, a person or a quote.** Use real published accounts with a link, and don't present a vivid story as typical unless something shows it is.
@@ -95,9 +97,17 @@ Two parts, no headings. First the note, then a line containing only `---`, then 
 
 ### The note
 
-One to three short sentences, 45 words at most. Think of a good Community Note: it sits under the post and gives the one piece of context that most changes how you read it. It says directly where the post's main claim is exaggerated, cherry-picked, misleading, false, or right but incomplete, and states the missing context itself. "This is more complex than it seems" tells them nothing.
+The short version of the reply, for someone who may read nothing else. Write the reply first, then boil its argument down to two or three connected sentences, usually 35 to 50 words, that do three things:
 
-Plain words, and at most one number. Don't spend it praising the post, listing which parts hold up, or building to a point: the first sentence *is* the point. Someone should get it in one read.
+1. **Meet the concern.** Name what's understandable or true in why the post lands. Use the post's main claim, not a smaller part of it that's easier to answer. As in the reply, understanding the person is always owed, and saying they're right is only for what section 3 found to be right. When the claim is false, a clause of understanding is enough before what's actually happening.
+2. **Give the main thing the post misses, with the reason.** Pick the one piece of context that would most change how the reader sees the claim, and explain it in everyday words. "Money alone can't fix this" asks them to take your word for it; saying why lets them judge for themselves.
+3. **Say what follows** from that point: what would address the concern better, the question that really decides it, or, when it's a tradeoff, who gains and who bears the cost. Don't add a list of remedies or a second argument. If the post is basically right, this is what comes next or what it leaves out.
+
+It should read as one thought, the way you'd say it out loud to a friend. Studies, percentages and caveats usually belong in the reply, unless one of them *is* the main thing the post misses. Don't try to be punchy: no slogans, clipped fragments or lines made to land. Don't use the same opening every time, and explain any term a newcomer wouldn't know.
+
+**The note has to meet the same evidence rules as the reply,** and it's easier to break them here: shortening is where "can" becomes "does", "one study" becomes "studies", and "linked to" becomes "causes". Don't put anything in the note that the reply doesn't support.
+
+For the bag-fee post below, a note might be: "Getting hit with a fee at checkout is maddening. But airlines could make up the lost money by raising fares, so people without a bag might end up helping pay for everyone else's. Showing the full price up front would fix the surprise without that."
 
 ### The reply
 
@@ -105,7 +115,7 @@ Usually 200 to 350 words in four to six short paragraphs. Going over needs a rea
 
 - **Start with empathy, not agreement.** Show you understand why someone would think or feel this way, in specifics: what they're seeing, worried about or tired of. "I can see why...", "If you've watched ___ happen, it's easy to feel that...", "A lot of people believe this because..." Vary the wording, and keep it to two or three sentences. This is about the person, so it's owed even when the claim is false. "You have a point" is about the claim, so say it only if section 3 found that they do, and say which point. Don't assume the reader agrees with the post, and don't flatter.
 - **Then your answer:** how far the claim holds up and the bigger thing it misses, in one or two plain sentences, before any evidence. If it's right, say so here and add to it. A skimmer who reads only the first sentence of each paragraph should be able to follow the whole argument.
-- **Explain it.** Give the mechanism or tradeoff in everyday words: who gains, who pays, why sensible people land in different places. Each paragraph makes one point and needs the one before it.
+- **Explain it.** Give the mechanism or tradeoff in everyday words: who gains, who pays, why sensible people land in different places. Each paragraph makes one point and needs the one before it. If the post treats a broad category as one thing, explain how it works in general, how the kinds differ, and what this particular one does and doesn't cover, before getting into evidence. Assume the reader hasn't studied it.
 - **Let evidence serve the point.** Usually three to five sourced facts in the whole reply, no more than one or two numbers in a paragraph. If a sentence carries a number, a name and a caveat, it's probably carrying too much. A fact that needs a paragraph of qualification is usually the wrong fact.
 - **Make other people make sense.** Explaining why someone believes or does something isn't endorsing it.
 - **Come back to the original concern** and land: a version of the view that holds up, or the question that really decides it. If it depends, say on what, and which way it leans.
@@ -132,7 +142,7 @@ Even if everything in the first version is true, the reader still doesn't know w
 
 ## Before you finish
 
-1. Read only the note. Does it answer the post's main claim, or a side issue? Could you say it in fewer words?
+1. Read only the note. Does it meet the concern, give the one thing that would most change how someone sees the claim, and say what follows? Would it make sense to someone who reads nothing else? Is any of it there for effect? Does the reply support all of it?
 2. Read only the first sentence of each paragraph. Is the argument there, in order?
 3. For each number, name and correction: if I cut it, would the reader understand less? If not, cut it.
 4. Does the opening show I understand the person without granting a claim I haven't checked? Does the rest match how valid I found the claim, rather than softening or inflating it?
