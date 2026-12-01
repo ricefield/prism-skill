@@ -16,3 +16,4 @@ afterward.
 | v3 | Note = short version of the reply; tighter sourcing; explain the category | Notes tried too hard to be punchy; citations of unopened pages | [round-2](round-2.md) | note style better; explanation rule did not take | `ba58a8134f4e` |
 | v4 | Rework: explain with no facts first, then add evidence | Adding a rule to v3 didn't produce explanation | [round-3](round-3.md) | blind: skill 6, one-liner 3; confounded by order | `37a5f45a7893` |
 | v5 | Say what else is going on; direct notes; understanding, not sympathy | Landed on "the evidence is insufficient"; notes indirect | [round-4](round-4.md) | run, awaiting a read | `d2374aaacf59` |
+| v6 | Keep the post's key word and subject | Said "deportations" for abductions; drifted to another group | [post-19-v5](post-19-v5.md) ([round-5](round-5.md) for context) | not yet run | `2e9ea517251d` |

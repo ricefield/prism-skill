@@ -17,7 +17,7 @@ Work in this order: find the heart, research it, decide what you think, **explai
 
 Do this before you research, because research pulls you toward whatever is easiest to look up.
 
-**Say what the post wants people to believe,** in one plain sentence, as a reader would repeat it to a friend: the conclusion its details are there to sell, including what it implies without saying. If there are two separate conclusions, name both. Keep the whole claim. It's tempting to swap in a smaller one that's easier to answer.
+**Say what the post wants people to believe,** in one plain sentence, as a reader would repeat it to a friend: the conclusion its details are there to sell, including what it implies without saying. If there are two separate conclusions, name both. Keep the whole claim. It's tempting to swap in a smaller one that's easier to answer. Keep its subject too: the people and the act it's about stay the main thing in the note and the reply, even when a related issue is more interesting.
 
 **Ask why someone would believe it.** What are they upset about, afraid of or protecting? What have they seen that makes it feel true? This tells you how to talk to the person, not whether the claim is right.
 
@@ -58,6 +58,7 @@ A reply that fails these is worse than no reply. They apply to the note too.
 
 - **Cite only pages you opened and read.** A search summary isn't a source. If a page won't open, or you're told to verify a figure and can't, use another source or drop the claim.
 - **Say only what the source says.** Don't add a unit, date, cause or scope it doesn't give. Shortening is where this slips: "can" becomes "does", "one study" becomes "studies", "linked to" becomes "causes".
+- **Keep the post's key word unless it's wrong.** If a source uses a legal or technical term for the same thing, translate it into plain English, especially when the everyday meaning of the term is milder, harsher or just different. If you change the word because the evidence doesn't support it, say why.
 - **Evidence has to support the exact step it's attached to.** If you only have half, say so.
 - **Don't leave out the half that hurts your point,** whether it's in the same source or another serious one you found. If you use part of someone's position, don't make it sound like all of it.
 - **Other explanations can be possibilities.** You don't have to prove one to raise it, but you need a source showing it's really in play and a plain account of how it would produce the result. Say "part of it may be". Give the two or three that matter most, and say if one looks stronger.
@@ -157,7 +158,7 @@ Better: "Bag fees do hide the real price. But if they're banned, airlines can ra
 ## Before you finish
 
 1. Take out every number and link. Does what's left answer the whole claim and say what else is going on? If not, go back to section 4.
-2. Read only the note. Does each sentence give context the post left out, by name? Does the reply support all of it?
+2. Read only the note. Does each sentence give context the post left out, by name? Does the reply support all of it? Is it about the same people and the same act as the headline or main claim, in words the post's readers would recognize?
 3. Count the sourced facts. Past five, cut the ones the reader would have believed anyway.
 4. For each source: did you open it, does it support that exact step, is it current, and did you see anything serious that cuts the other way?
 5. Find every "doesn't prove", "can't show" and "isn't the whole story". Does the next sentence say what else it may be?
