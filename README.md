@@ -56,6 +56,8 @@ ln -s "$PWD/prism-skill/skills/prism" ~/.claude/skills/prism
 
 ### With the skills CLI
 
+Not tested yet. If it fails, copy the folder as above.
+
 ```bash
 npx skills add git@github.com:ricefield/prism-skill.git --skill prism
 ```
