@@ -18,4 +18,4 @@ afterward.
 | v5 | Say what else is going on; direct notes; understanding, not sympathy | Landed on "the evidence is insufficient"; notes indirect | [round-4](round-4.md) | "pretty happy with these"; accepted as baseline after v6 and v7 were written | `d2374aaacf59` |
 | v6 | Keep the post's key word and subject | Said "deportations" for abductions; drifted to another group | [post-19-v5](post-19-v5.md) ([round-5](round-5.md) for context) | word fixed, subject not | `2e9ea517251d` |
 | v7 | A right claim is deepened, not widened | The push for "what else" pulled right posts off subject | [round-6](round-6.md) | subject fixed on 19, word slipped back; no broad regression against v5, but lost the why on 15 | `b519c19f429c` |
-| v8 | Right posts get how **and why** | v7 explained how a denial happens, dropped why | [round-7](round-7.md), [round-8](round-8.md) | not yet run | `0f941971ec71` |
+| v8 | Right posts get how **and why** | v7 explained how a denial happens, dropped why | [round-7](round-7.md), [round-8](round-8.md) | both targeted fixes took, one note too long; "much much better"; **accepted** ([round-9](round-9.md)) | `0f941971ec71` |
