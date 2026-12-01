@@ -1,0 +1,4 @@
+.DS_Store
+*.zip
+# Saved posts and replies quote other people. Keep them local.
+benchmark/
