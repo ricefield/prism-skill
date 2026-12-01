@@ -17,3 +17,4 @@ afterward.
 | v4 | Rework: explain with no facts first, then add evidence | Adding a rule to v3 didn't produce explanation | [round-3](round-3.md) | blind: skill 6, one-liner 3; confounded by order | `37a5f45a7893` |
 | v5 | Say what else is going on; direct notes; understanding, not sympathy | Landed on "the evidence is insufficient"; notes indirect | [round-4](round-4.md) | run, awaiting a read | `d2374aaacf59` |
 | v6 | Keep the post's key word and subject | Said "deportations" for abductions; drifted to another group | [post-19-v5](post-19-v5.md) ([round-5](round-5.md) for context) | word fixed, subject not | `2e9ea517251d` |
+| v7 | A right claim is deepened, not widened | The push for "what else" pulled right posts off subject | [round-6](round-6.md) | not yet run | `b519c19f429c` |

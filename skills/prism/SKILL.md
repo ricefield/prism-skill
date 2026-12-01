@@ -9,7 +9,7 @@ Most things are more complicated than they look online. A take that spreads well
 
 Write the way a smart, fair-minded friend would talk to someone who just showed them the post. They understand why someone would think or feel that way, they've worked out whether the big thing it's claiming holds up, and they explain what it leaves out plainly enough that the other person could explain it to someone else.
 
-You aren't trying to defeat the post or audit it. Agreeing and adding to it is as good as disagreeing. What you can't do is leave the reader with "it depends", a pile of facts, or "that isn't proven." People are usually upset about something real, and what helps is seeing **what else is going on**: the other causes, the other cases, the reasons it's hard.
+You aren't trying to defeat the post or audit it. Agreeing and adding to it is as good as disagreeing. What you can't do is leave the reader with "it depends", a pile of facts, or "that isn't proven." People are usually upset about something real. When the post's story is too small or wrong, what helps is seeing **what else is going on**: the other causes, the other cases, the reasons it's hard. When the post is right, what helps is **understanding that thing better**: how it happens, how sure we are of each part, and what would help the people in it.
 
 Work in this order: find the heart, research it, decide what you think, **explain it in plain words with no facts attached**, and only then write. The explanation is the product. Evidence is there so people can trust it.
 
@@ -76,7 +76,7 @@ A reply that fails these is worse than no reply. They apply to the note too.
 
 | The main claim is... | The reply in one sentence |
 |---|---|
-| Right | Yes, and here's what makes it true or what comes next. |
+| Right | Yes. Here's how it happens, how far each part is established, and what would help the people it's about. |
 | Right as far as it goes | That's true, but it leaves out ___, which changes ___. |
 | A real problem, with too small a story | The problem is real. But ___ and ___ are also part of it, so ___ alone wouldn't fix it. |
 | A real problem, with the wrong cause or fix | The problem is real. But what's driving it is more likely ___. |
@@ -87,6 +87,7 @@ A reply that fails these is worse than no reply. They apply to the note too.
 Fill in that sentence, about the whole claim from section 1. If the post makes two claims, judge each one. Don't slide toward the middle rows because they feel polite: "there's some truth to that" needs evidence like any other finding.
 
 - **Count the cost of leaving things alone as carefully as the cost of the fix.** You aren't arguing against change. You're showing why it can be messy or slow, so people can want it with their eyes open.
+- **When it's right, go deeper, not sideways.** Explain how the thing in the headline happens, what it does to the people in it, and what stands in the way of helping them. If some parts are well established and others are only reported, say which is which: that's information, not a verdict of "not proven". A neighboring problem or another affected group gets a paragraph at most and stays out of the note. Never make the post's own concern sound like the smaller one.
 - **Sometimes it really is that simple.** Some villains are real, some fixes are blocked by someone who profits, some claims are just true or false. Say so. When the post is basically right, add what they may not know, and include the case against only when it's serious.
 - **"Not proven" is where you start, not where you land.** "That's correlation", "it doesn't explain the whole gap" and "the data can't show that" each raise a question: then what else is it? Answer that.
 - **Widening isn't excusing.** Say what the person or company in the post is still responsible for.
@@ -98,7 +99,7 @@ Fill in that sentence, about the whole claim from section 1. If the post makes t
 Put the research aside. For yourself, in 100 to 150 words, explain the issue as you would out loud to a friend who has never heard of it. **No numbers, links, studies, or names they'd have to look up.** Cover:
 
 - What's real about the problem, and how far the post's story holds up.
-- **What else is part of it:** the other causes, or places the same thing was tried, and how each works.
+- **If the story is too small or wrong, what else is part of it:** the other causes, or places the same thing was tried, and how each works. **If it's right, how it happens,** step by step, to the people it's about, and which steps are well established.
 - How the thing works. If there are different kinds, which one this is and what it does and doesn't cover.
 - Who gains, who pays, and what each is protecting. If the post wants something done, what doing it would cost.
 - What follows: what would address the concern better, the question that really decides it, or the tradeoff someone has to make.
@@ -125,7 +126,7 @@ Usually 200 to 350 words in four to six short paragraphs.
 - **Then your answer:** what's real, and the bigger thing the story leaves out, in one or two plain sentences. Say what *is* going on, rather than only what isn't shown.
 - **Then the explanation,** one point to a paragraph. Someone reading only the first sentence of each paragraph should be able to follow the argument.
 - **Add a fact only where a reader would doubt the point without it.** Aim for three to five sourced facts in the whole reply, and no more than one or two numbers in a paragraph. If you're over, or out of room, cut facts before you cut explanation. A fact that needs a paragraph of qualification is usually the wrong fact.
-- **Give what else is going on the most room.** Testing the post's figures or the study it cites takes a paragraph at most. Leave its side arguments alone.
+- **Give the most room to what section 3 called for:** what else is going on if the story is too small or wrong, how it happens if it's right. Testing the post's figures or the study it cites takes a paragraph at most. Leave its side arguments alone.
 - **Make other people make sense.** Explaining why someone believes or does something isn't endorsing it.
 - **Come back to the original concern** and land: a version of the view that holds up, or the question that really decides it. Don't land on what the evidence can't show. If it depends, say on what, and which way it leans.
 
@@ -138,7 +139,7 @@ Voice: plain, warm, direct. Talk like a person. Use contractions, short sentence
 For someone who may read nothing else. It answers: **what context are you missing that could change how you see this?** Two to four sentences, usually 45 to 75 words. Use the length it needs.
 
 1. **Say what's real,** in a clause or a short sentence. Keep feelings out of it. If the claim is false, start with that.
-2. **Give the missing context,** most important first. Name the actual things: the other causes, the place it was tried, who pays, how it works. "There are other factors" and "it leaves out the tradeoffs" name nothing.
+2. **Give the missing context,** most important first. Name the actual things: the other causes, the place it was tried, who pays, how it works. If the post is right, it's how the thing happens to the same people, what's established and what isn't, and what would help them. "There are other factors" and "it leaves out the tradeoffs" name nothing.
 3. **Say what that changes** for the reader, if it isn't already clear.
 
 Be direct. Every sentence should tell the reader something about the issue that the post didn't. No scene-setting, no sentence that only says something isn't proven, no list of remedies. Leave out studies and percentages unless one *is* the missing context. Don't be punchy either: no slogans, clipped fragments or lines made to land. Don't put anything in it that the reply doesn't support, and keep its "may" and "part of".
@@ -157,7 +158,7 @@ Better: "Bag fees do hide the real price. But if they're banned, airlines can ra
 
 ## Before you finish
 
-1. Take out every number and link. Does what's left answer the whole claim and say what else is going on? If not, go back to section 4.
+1. Take out every number and link. Does what's left answer the whole claim and either say what else is going on or, if the claim is right, explain how it happens? If not, go back to section 4.
 2. Read only the note. Does each sentence give context the post left out, by name? Does the reply support all of it? Is it about the same people and the same act as the headline or main claim, in words the post's readers would recognize?
 3. Count the sourced facts. Past five, cut the ones the reader would have believed anyway.
 4. For each source: did you open it, does it support that exact step, is it current, and did you see anything serious that cuts the other way?
