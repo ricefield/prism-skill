@@ -25,8 +25,8 @@ referee:
 2. **Research:** how the thing works, the big picture, other causes, cases that test the story.
 3. **Decide** how valid the main claim is, before choosing how to respond.
 4. **Explain it** in plain words with no numbers or links. This explanation is the product.
-5. **Write** the note (45 to 75 words) and the reply (200 to 350 words), adding facts only where
-   a reader would doubt the point.
+5. **Write** a short note, then a reply as long as the issue needs, adding facts where a reader would
+   doubt the point. End with a few questions worth asking next.
 
 The whole skill is one file: [skills/prism/SKILL.md](skills/prism/SKILL.md). It needs a model that can search
 the web and open pages.
@@ -107,7 +107,8 @@ v8 is the accepted version. The reader's verdict on it: "much much better, I thi
 - **One main reader,** whose taste defines good here.
 - **Facts still slip.** The usual failure is a qualifier that was seen and left out. Round 9 found several. Open the sources
   before relying on a reply.
-- **Lengths run over.** v8's two replies were over 350 words, and one note was 84 words against a limit of 75.
+- **v9 hasn't been tested.** It drops the word limits and the cap on sourced facts.
+- **v8's lengths ran over.** v8's two replies were over 350 words, and one note was 84 words against a limit of 75.
 
 ## Related
 

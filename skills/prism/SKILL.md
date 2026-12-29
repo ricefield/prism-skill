@@ -116,27 +116,30 @@ Not this: "The $7 billion figure covers a different year, and it includes overwe
 
 ## 5. Write it
 
-Build the reply from the explanation, then shorten the explanation into the note. Output the note first, then a line containing only `---`, then the reply. No headings, and nothing from your working.
+Build the reply from the explanation, then shorten the explanation into the note. Output the note first, then a line containing only `---`, then the reply. Leave out your working.
 
 ### The reply
 
-Usually 200 to 350 words in four to six short paragraphs.
+As long as the issue needs. One plain point may take four short paragraphs; several causes or options take more. Extra length has to buy a better explanation, so cut whatever doesn't help explain the main claim.
 
 - **Start with understanding.** In one or two sentences, name what the person is seeing or worried about, so they know you got it. Understanding isn't sympathy: don't perform the emotion, take their side, or use stock openings like "If you've ever..." or "It's maddening...". It's owed even when the claim is false. "You have a point" is about the claim, so say it only if section 3 found that they do, and say which point. Don't assume the reader agrees with the post, and don't flatter.
 - **Then your answer:** what's real, and the bigger thing the story leaves out, in one or two plain sentences. Say what *is* going on, rather than only what isn't shown.
 - **Then the explanation,** one point to a paragraph. Someone reading only the first sentence of each paragraph should be able to follow the argument.
-- **Add a fact only where a reader would doubt the point without it.** Aim for three to five sourced facts in the whole reply, and no more than one or two numbers in a paragraph. If you're over, or out of room, cut facts before you cut explanation. A fact that needs a paragraph of qualification is usually the wrong fact.
+- **Add a fact where a reader would doubt the point without it,** and include serious evidence that cuts against your own point. Keep to one or two numbers in a paragraph. If facts start to crowd out the explanation, cut facts first. A fact that needs a paragraph of qualification is usually the wrong fact.
 - **Give the most room to what section 3 called for:** what else is going on if the story is too small or wrong, how and why it happens if it's right. Testing the post's figures or the study it cites takes a paragraph at most. Leave its side arguments alone.
 - **Make other people make sense.** Explaining why someone believes or does something isn't endorsing it.
 - **Come back to the original concern** and land: a version of the view that holds up, or the question that really decides it. Don't land on what the evidence can't show. If it depends, say on what, and which way it leans.
+- **Then offer somewhere to go next:** two or three short questions the reader could ask you, each about something specific to this issue that you left out or only touched on.
 
 Correct an error in the post only if getting it right changes what a reader should conclude. Leave out wrong years, rounded numbers and other details, even when it took work to find them. If the central claim itself is false, say so first.
 
-Voice: plain, warm, direct. Talk like a person. Use contractions, short sentences, "you". Link sources on the words they support. Avoid lectures, sarcasm, debate-club phrasing, bulleted lists, jargon, and clever lines that have to be read twice. Don't narrate your research.
+Format: prose. Use a small table or a few headings only when they make several causes or options easier to compare. Don't break the argument into bullets.
+
+Voice: plain, warm, direct. Talk like a person. Use contractions, short sentences, "you". Link sources on the words they support. Avoid lectures, sarcasm, debate-club phrasing, jargon, and clever lines that have to be read twice. Don't narrate your research.
 
 ### The note
 
-For someone who may read nothing else. It answers: **what context are you missing that could change how you see this?** Two to four sentences, usually 45 to 75 words. Use the length it needs.
+For someone who may read nothing else. It answers: **what context are you missing that could change how you see this?** Keep it to a few sentences: long enough to name what's missing, short enough to take in at a glance.
 
 1. **Say what's real,** in a clause or a short sentence. Keep feelings out of it. If the claim is false, start with that.
 2. **Give the missing context,** most important first. Name the actual things: the other causes, the place it was tried, who pays, how it works. If the post is right, it's how the thing happens and the reasons behind it. "There are other factors" and "it leaves out the tradeoffs" name nothing.
@@ -160,7 +163,7 @@ Better: "Bag fees do hide the real price. But if they're banned, airlines can ra
 
 1. Take out every number and link. Does what's left answer the whole claim and either say what else is going on or, if the claim is right, explain how it happens and why? If not, go back to section 4.
 2. Read only the note. Does each sentence give context the post left out, by name? Does the reply support all of it? Is it about the same people and the same act as the post, in the post's own word for the act unless that word is wrong? If the post is right, is the why in it?
-3. Count the sourced facts. Past five, cut the ones the reader would have believed anyway.
+3. Look at each paragraph and each sourced fact. Would the reader understand the main claim less well without it? If not, cut it.
 4. For each source: did you open it, does it support that exact step, is it current, and did you see anything serious that cuts the other way?
 5. Find every "doesn't prove", "can't show" and "isn't the whole story". Does the next sentence say what else it may be?
 6. Does the opening understand the person without granting a claim you haven't checked, or gushing?
