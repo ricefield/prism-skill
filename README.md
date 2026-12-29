@@ -1,6 +1,6 @@
 # Prism
 
-A skill for Claude that widens a one-sided take. Give it a post, article or headline that makes a
+A skill for AI assistants that widens a one-sided take. Give it a post, article or headline that makes a
 contested issue sound simple. It researches the issue and writes back a short context note and a reply.
 
 ## Goal
@@ -28,60 +28,76 @@ referee:
 5. **Write** a short note, then a reply that shows the whole picture briefly (usually 300 to 400 words),
    adding facts where a reader would doubt the point.
 
-The whole skill is one file: [skills/prism/SKILL.md](skills/prism/SKILL.md). It needs a model that can search
-the web and open pages.
+The whole skill is one file: [skills/prism/SKILL.md](skills/prism/SKILL.md), in the open
+[Agent Skills](https://agentskills.io/specification) format. Nothing in it is specific to one assistant or model. It needs
+one that can search the web and open pages.
 
 ## Install
 
-The skill stands alone: no build step, API key or dependencies.
+The skill is plain text: no build step, API key or dependencies.
 
-### Claude Code
+### Any assistant, nothing to install
+
+Paste this into a chat that has web access, with the post, link or screenshot after it:
+
+```text
+Use the Prism skill to show me what this post leaves out and the bigger picture behind it. Read and follow
+https://raw.githubusercontent.com/ricefield/prism-skill/main/skills/prism/SKILL.md
+```
+
+If the assistant can't open the link, paste in or attach the contents of `SKILL.md`.
+
+### Coding agents
+
+Copy the folder to wherever your agent looks for skills:
+
+| Agent | For every project | For one project |
+|---|---|---|
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Gemini CLI | `~/.agents/skills/` or `~/.gemini/skills/` | `.agents/skills/` or `.gemini/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Others | see the agent's documentation | see the agent's documentation |
+
+For example, for Codex and Gemini CLI together:
 
 ```bash
 git clone https://github.com/ricefield/prism-skill.git
 ```
 
 ```bash
-mkdir -p ~/.claude/skills && cp -R prism-skill/skills/prism ~/.claude/skills/
+mkdir -p ~/.agents/skills && cp -R prism-skill/skills/prism ~/.agents/skills/
 ```
 
-That makes it available in every project. For one project only, copy it to `.claude/skills/` inside that
-project. Start a new session if it doesn't show up.
+Start a new session if it doesn't show up. To update, pull and copy again.
 
-To update, pull and copy again. To track the repo automatically, link it in place of copying:
+The [skills CLI](https://github.com/vercel-labs/skills) can install it for many agents at once. That route hasn't been tested with
+this repo:
 
 ```bash
-ln -s "$PWD/prism-skill/skills/prism" ~/.claude/skills/prism
+npx skills add ricefield/prism-skill --skill prism
 ```
 
-### With the skills CLI
+### Chat apps that accept skill uploads
 
-Not tested yet. If it fails, copy the folder as above.
-
-```bash
-npx skills add https://github.com/ricefield/prism-skill.git --skill prism
-```
-
-### Claude app (claude.ai or desktop)
-
-Zip the folder, then upload the zip where the app lets you add a custom skill. Web search has to be on.
+Some chat apps, including Claude and ChatGPT on certain plans, let you upload a custom skill. If yours takes a zip:
 
 ```bash
 cd prism-skill/skills && zip -r prism.zip prism
 ```
 
-### Anything else
+### Where it has been tried
 
-Use the contents of `SKILL.md` as the instructions for any model that has web search and page reading. It has only been
-tested with Claude Opus 5.5 in Claude Code.
+The scored rounds all used Claude Opus 5.5 in Claude Code. v8 and v9 were also tried informally in ChatGPT, through a link
+like the one above. Nothing else has been tested, so quality may vary with the model and how well it searches.
 
 ## Use
 
-Paste a post, link or screenshot, with or without a question:
+Once it's installed, paste a post, link or screenshot, with or without a question:
 
-> /prism "Airlines raked in $7 billion in bag fees last year. Pure greed. Ban them and flying gets cheaper."
+> Use Prism on this: "Airlines raked in $7 billion in bag fees last year. Pure greed. Ban them and flying gets cheaper."
 
-Asking "what's missing here?" or "what's the other side?" about a post should trigger it too.
+Asking "what's missing here?" or "what's the other side?" about a post should trigger it too. Some agents also have a
+shortcut for calling a skill by name, such as `/prism` in Claude Code or `$prism` in Codex.
 
 ## How it was made
 
@@ -112,8 +128,8 @@ v9 is the accepted version. The reader's verdict, after trying it in ChatGPT: "t
 
 ## Related
 
-Prism began as a Chrome extension, in [ricefield/prism](https://github.com/ricefield/prism). That repo has its own
-older copy of a Prism skill and doesn't use this one yet. This repo doesn't depend on it.
+The [Prism Chrome extension](https://github.com/ricefield/prism-extension) adds a button to posts that opens ChatGPT with the
+post and a link to this skill. This repo doesn't depend on it.
 
 ## License
 
