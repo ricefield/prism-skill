@@ -31,3 +31,8 @@ view, so that contradicts the goal".
 
 What v9 should do: keep the breadth and explain each part briefly. What to watch for: replies losing the main claim in details, which
 is why v2 set the limits (round 1), and replies that get shorter by dropping perspectives.
+
+## Revised v9 (`5c7e3335666d`), same day
+
+Jonathan tried it in ChatGPT: "this is much better". v9 replaces v8 as the accepted version. The replies weren't shared, so their
+sources and lengths haven't been checked.
