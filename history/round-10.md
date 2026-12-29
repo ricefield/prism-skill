@@ -18,5 +18,16 @@ was 2.2% after inflation, 2.4% before inflation in fully stabilized buildings, a
 Then, on length (Dec 29): "I'm not sure how useful some of the length stuff is anymore now that it's not running in the
 sidebar -- we now have more freedom with length and format".
 
-What v9 should fix: the limits, which were being missed anyway. What it must not bring back: the reason v2 set them, which was
-replies losing the main claim in details (round 1).
+## First draft of v9 (`d98eb5596e9b`), same day
+
+It had no word limits and no cap on sourced facts, allowed tables and headings, and ended with questions to ask next. Jonathan tried
+it in ChatGPT. The replies weren't shared, so nothing here was measured.
+
+Their read: "the response is too long and has too many distracting parts. so _some_ instruction around concision is probably
+helpful, even if it's not a strict limitation."
+
+Claude then proposed one or two main points, leaving out the rest. Jonathan turned that down: "the goal is to give the user a broader
+view, so that contradicts the goal".
+
+What v9 should do: keep the breadth and explain each part briefly. What to watch for: replies losing the main claim in details, which
+is why v2 set the limits (round 1), and replies that get shorter by dropping perspectives.
